@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Bitexpro Signature Auto",
+  "version": "1.0.2",
+  "description": "Auto-calculates X-BEX-SIGNATURE for Bitexpro API",
+  "permissions": [],
+  "host_permissions": ["https://websdk.bitexpro.eu/*"],
+  "content_scripts": [{
+    "matches": ["https://websdk.bitexpro.eu/*"],
+    "js": ["content.js"],
+    "run_at": "document_end"
+  }],
+  "icons": {
+    "16": "sha384.png",
+    "48": "sha384.png",
+    "128": "sha384.png"
+  }
+} 
